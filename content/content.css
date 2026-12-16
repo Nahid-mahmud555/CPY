@@ -1,0 +1,20 @@
+#cpy-grab-bubble {
+  position: absolute;
+  z-index: 2147483647;
+  background: linear-gradient(135deg, #6366f1, #06b6d4);
+  color: #ffffff;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.12s ease, opacity 0.15s ease;
+}
+
+#cpy-grab-bubble:hover {
+  transform: scale(1.06);
+}

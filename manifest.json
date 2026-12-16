@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "CPY — One Click and Download",
+  "version": "1.0.0",
+  "description": "Select any text on the web, grab it in one click, and export your collection as JSON, CSV, TXT, or PDF — 100% offline.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage",
+    "contextMenus"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "CPY — Export Saved Text",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content/content.js"],
+      "css": ["content/content.css"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "cpy@nahidmahmud.dev",
+      "strict_min_version": "121.0"
+    }
+  }
+}
